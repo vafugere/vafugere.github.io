@@ -6,10 +6,11 @@ body {
     display: flex;
     background-color: #f4d184;
     width: 500px;
-    height: 100vh;
+    min-height: 100%;
     top: 0;
+    bottom: 0;
     left: 300px;
-    position: relative;
+    position: fixed;
     z-index: 1;
 }
 .img {
@@ -21,7 +22,6 @@ body {
     top: 20px;
     left: 440px;
     z-index: 2;
-
 }
 .container {
     display: flex;
